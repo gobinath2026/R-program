@@ -1,0 +1,67 @@
+#Arithmetic expresions
+a<-20
+b<-10
+cat("Addition:",a+b,"\n")
+cat("subtraction:,a-b,"\n")
+cat("subtraction:",a-b,"\n")
+cat("Multiplication:",a*b,"\n")
+cat("Division:",a/b,"\n")
+cat("Modulus:",a%%b,"\n")
+cat("Exponent:",a^b,"\n")
+#Relational expression
+a<-15
+<-10
+#Relational expression
+a<-15
+b<-10
+print(a>b)
+print(a<b)
+print(a==b)
+print(a!+b)
+print(a!=b)
+print(a>=b)
+print(a<=b)
+#Logica Expression
+#Logical Expression
+a<-15
+b<-10
+print(a>5&b<15)
+print(a>15|a15)
+print(a>15|a<15)
+print(!(a>5))
+#Conditional Expression
+num<-15
+if(num%%2==0)
+print("Even Number")
+else
+print("Odd Number")
+a<-10
+b<-20
+<-30
+if(a>b&&a>c){
+print(a)
+}else if (b>c){
+print(b)
+}else{
+print(c)
+}
+a<-10
+b<-20
+c<-30
+d<-(a*b*c)/100
+print(d)
+a<-10
+b<-20
+c<-30
+if(a>b&&a>c){
+print(a)
+}else if (b>c){
+print(b)
+}else{
+print(c)
+}
+a<-10
+b<-20
+c<-30
+d<-(a*b*c)/100
+print(d)
